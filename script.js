@@ -28,14 +28,14 @@ const musicDock = document.getElementById("persistent-music");
 songStart.addEventListener("click", () => {
   if (!musicDock.querySelector("iframe")) {
     const player = document.createElement("iframe");
-    player.src = "https://www.youtube.com/embed/qMbqVCv_dFY?autoplay=1&rel=0";
+    player.src = "https://www.youtube-nocookie.com/embed/qMbqVCv_dFY?autoplay=1&controls=1&playsinline=1&rel=0";
     player.title = "Sunsetz instrumental";
-    player.allow = "autoplay; encrypted-media; picture-in-picture";
+    player.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
     player.allowFullscreen = true;
     musicDock.appendChild(player);
   }
   musicDock.classList.add("music-visible");
-  songStart.textContent = "song is playing ♡";
+  songStart.textContent = "song player opened ♡";
   songStart.disabled = true;
 });
 
