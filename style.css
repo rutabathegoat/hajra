@@ -97,9 +97,9 @@ body{background-color:#f8eeeb;background-image:radial-gradient(#e8cfd0 1px,trans
 .gift-illustration .icon-heart{fill:#d99aaa;stroke:none}
 .flower-icon svg{width:56px;height:60px}.camera-icon svg{width:58px}.music-icon svg{width:55px;height:55px}
 .gift-choice strong{font-size:18px;color:#76535d}.gift-choice small{font-size:10px;letter-spacing:.2px}
-.bouquet-stage{position:relative;width:min(100%,360px);margin:8px auto 10px;padding:8px 18px 0;background:radial-gradient(ellipse at center,#fff8ef 0%,#f8e7df 58%,transparent 70%)}
-.bouquet-art{display:block;width:100%;height:auto;max-height:385px;object-fit:contain;margin:0 auto;filter:drop-shadow(0 12px 14px #9b68772b)}
-.bouquet-caption{position:absolute;z-index:1;top:17px;left:50%;transform:translateX(-50%);white-space:nowrap;font-family:"Playfair Display",serif;font-style:italic;font-size:11px;color:#9a6c76;letter-spacing:.5px}
+.bouquet-stage{position:relative;width:min(100%,225px);margin:4px auto 8px;padding:3px 10px 0;background:radial-gradient(ellipse at center,#fff8ef 0%,#f8e7df 58%,transparent 70%)}
+.bouquet-art{display:block;width:100%;height:auto;max-height:215px;object-fit:contain;margin:0 auto;filter:drop-shadow(0 12px 14px #9b68772b)}
+.bouquet-caption{position:absolute;z-index:1;top:8px;left:50%;transform:translateX(-50%);white-space:nowrap;font-family:"Playfair Display",serif;font-style:italic;font-size:11px;color:#9a6c76;letter-spacing:.5px}
 .flower-picker{gap:10px;margin:17px auto}
 .flower-option{display:inline-flex;align-items:center;gap:8px;border-radius:30px;padding:10px 15px;background:#fffaf3;border-color:#e3c1c6;box-shadow:0 2px 7px #a9768012}
 .flower-option.selected{background:#b9798d;color:#fff;border-color:#b9798d}
@@ -118,4 +118,4 @@ body{background-color:#f8eeeb;background-image:radial-gradient(#e8cfd0 1px,trans
 .cake-flower span:first-child{transform:rotate(-35deg)}.cake-flower span:nth-child(2){transform:rotate(35deg);background:#efbdc4}.cake-flower i{position:absolute;width:3px;height:28px;background:#648568;left:13px;top:15px;transform:rotate(-7deg)}
 .button-sparkle{font-size:17px;font-weight:400}
 .confetti-piece{color:#c77d91;font-family:Georgia,serif}
-@media(max-width:520px){.bouquet-stage{max-width:300px}.bouquet-art{max-height:330px}.gift-choice{min-height:145px}.gift-illustration{width:55px;height:52px}.gift-illustration svg{max-height:50px}.bouquet-caption{font-size:10px}}
+@media(max-width:520px){.bouquet-stage{max-width:190px}.bouquet-art{max-height:185px}.gift-choice{min-height:145px}.gift-illustration{width:55px;height:52px}.gift-illustration svg{max-height:50px}.bouquet-caption{font-size:10px}}
