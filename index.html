@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6dce2">
+  <title>For Hajra ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-wrap">
+    <header class="top-note">
+      <span>♡ a little something made with love ♡</span>
+      <span class="date-note">23 . 12 . 2026</span>
+    </header>
+
+    <main class="scrapbook">
+      <div class="tape tape-left"></div>
+      <div class="tape tape-right"></div>
+      <div class="side-doodle doodle-left">✿</div>
+      <div class="side-doodle doodle-right">♡</div>
+
+      <section class="screen active" id="welcome">
+        <p class="eyebrow">a special delivery for</p>
+        <h1>Hajra's<br><em>20th birthday</em></h1>
+        <div class="hero-art" aria-label="Birthday gift illustration">
+          <span class="sparkle s1">✧</span><span class="sparkle s2">✦</span>
+          <div class="big-bow">🎀</div>
+          <div class="gift-box"><span></span></div>
+          <div class="tiny-flower">🌷</div>
+        </div>
+        <p class="intro-copy">A tiny corner of the internet, made just for you.</p>
+        <button class="primary-btn" data-next="gifts">open your surprise <span>♡</span></button>
+        <p class="tiny-note">made with love by rutaba</p>
+      </section>
+
+      <section class="screen" id="gifts">
+        <p class="eyebrow">choose your little surprise</p>
+        <h2>Where should we<br><em>begin, birthday girl?</em></h2>
+        <p class="section-copy">There are a few things waiting for you...</p>
+        <div class="gift-grid">
+          <button class="gift-choice" data-next="letter">
+            <span class="gift-emoji">💌</span><strong>a little letter</strong><small>something from my heart</small>
+          </button>
+          <button class="gift-choice" data-next="flowers">
+            <span class="gift-emoji">🌷</span><strong>flowers for you</strong><small>your very own bouquet</small>
+          </button>
+          <button class="gift-choice" data-next="memories">
+            <span class="gift-emoji">📸</span><strong>our memories</strong><small>little moments, forever</small>
+          </button>
+          <button class="gift-choice" data-next="song">
+            <span class="gift-emoji">🎧</span><strong>a song for you</strong><small>press play, think of us</small>
+          </button>
+        </div>
+        <button class="text-btn" data-next="final">skip to the cake →</button>
+      </section>
+
+      <section class="screen" id="letter">
+        <p class="eyebrow">open when you need a reminder</p>
+        <h2>A letter for <em>my Hajra</em></h2>
+        <div class="letter-paper">
+          <div class="letter-stamp">♡</div>
+          <p class="handwriting">HEYYYY HAJRA HAPPYY 20TH!!</p>
+          <p> I AM SO HAPPY FOR YOU, AND I AM SO GRATEFUL THAT YOU'RE MY BEST FRIEND. I LOVE YOU SO MUCHHH. YOU'RE THE BEST THING IN MY LIFE. I LOVEEE YOUUUUU :3 </p>
+          <p class="handwriting signoff">always your bestie,<br>rutaba ♡</p>
+        </div>
+        <p class="section-copy">Twenty looks so lovely on you. I hope this year is as wonderful as you are.</p>
+        <button class="primary-btn" data-next="gifts">back to surprises</button>
+      </section>
+
+      <section class="screen" id="flowers">
+        <p class="eyebrow">picked especially for you</p>
+        <h2>A bouquet of <em>tulips</em></h2>
+        <p class="section-copy">Because you deserve flowers on your birthday and every ordinary day, too.</p>
+        <div class="bouquet-art" aria-label="Tulip bouquet">🌷🌷🌷<br>🌷💐🌷<br><span>♡</span></div>
+        <div class="flower-picker">
+          <button class="flower-option selected" data-flower="Pink tulips">🌷 pink tulips</button>
+          <button class="flower-option" data-flower="Cream tulips">🤍 cream tulips</button>
+          <button class="flower-option" data-flower="A mixed bouquet">💐 mixed bouquet</button>
+        </div>
+        <p class="picked-message" id="flower-message">Your bouquet: pink tulips ♡</p>
+        <button class="primary-btn" data-next="gifts">back to surprises</button>
+      </section>
+
+      <section class="screen" id="memories">
+        <p class="eyebrow">little pieces of us</p>
+        <h2>Our tiny <em>memory book</em></h2>
+        <p class="section-copy">Replace these spaces with your favourite pictures together.</p>
+        <div class="photo-grid">
+          <figure class="photo-card tilt-left"><img src="images/photo1.webp" alt="Rutaba and Hajra together at an event"><figcaption>one of my favourite days</figcaption></figure>
+          <figure class="photo-card tilt-right"><img src="images/photo2.webp" alt="A close-up selfie of Rutaba and Hajra"><figcaption>us being us ♡</figcaption></figure>
+          <figure class="photo-card tilt-left"><img src="images/group-memory.webp" alt="A group memory with friends"><figcaption>our people, our memories</figcaption></figure>
+        </div>
+        <button class="primary-btn" data-next="gifts">back to surprises</button>
+      </section>
+
+      <section class="screen" id="song">
+        <p class="eyebrow">a song that belongs in this little moment</p>
+        <h2>Press play, <em>birthday girl</em></h2>
+        <div class="music-card">
+          <div class="record">♫</div>
+          <p class="music-label">a song for hajra</p>
+          <h3>Sunsetz</h3>
+          <p>Cigarettes After Sex</p>
+          <a class="primary-btn music-link" href="https://open.spotify.com/search/Sunsetz%20Cigarettes%20After%20Sex" target="_blank" rel="noopener">listen on Spotify ↗</a>
+          <small>Spotify will open separately. You can come back here whenever you like ♡</small>
+        </div>
+        <button class="primary-btn" data-next="gifts">back to surprises</button>
+      </section>
+
+      <section class="screen" id="final">
+        <p class="eyebrow">one last thing...</p>
+        <h2>Make a wish, <em>Hajra!</em></h2>
+        <div class="cake-scene">
+          <div class="candles"><span>🕯️</span><span>🕯️</span><span>🕯️</span></div>
+          <div class="cake-top"></div><div class="cake-middle"></div><div class="cake-bottom"></div>
+          <div class="cake-plate"></div>
+          <div class="cake-flower">🌷</div>
+        </div>
+        <h2 class="final-title">Happy 20th Birthday!</h2>
+        <p class="final-message">I hope this new chapter brings you all the happiness, love, laughter and beautiful things you deserve. Thank you for being my best friend. I love you endlessly. ♡</p>
+        <p class="handwriting final-sign">with all my love, rutaba</p>
+        <button class="primary-btn" id="confetti-btn">celebrate again! ✨</button>
+        <button class="text-btn" data-next="gifts">visit the surprises again</button>
+      </section>
+
+      <footer class="scrapbook-footer">
+        <span>made with ♡ for hajra</span>
+        <span>page <b id="page-number">01</b> / 07</span>
+      </footer>
+    </main>
+    <p class="outside-note">a little birthday website by rutaba · 2026</p>
+  </div>
+  <div class="confetti-layer" id="confetti-layer" aria-hidden="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>
