@@ -22,6 +22,23 @@ document.querySelectorAll(".flower-option").forEach(button => {
   });
 });
 
+
+const songStart = document.getElementById("song-start");
+const musicDock = document.getElementById("persistent-music");
+songStart.addEventListener("click", () => {
+  if (!musicDock.querySelector("iframe")) {
+    const player = document.createElement("iframe");
+    player.src = "https://www.youtube.com/embed/qMbqVCv_dFY?autoplay=1&rel=0";
+    player.title = "Sunsetz instrumental";
+    player.allow = "autoplay; encrypted-media; picture-in-picture";
+    player.allowFullscreen = true;
+    musicDock.appendChild(player);
+  }
+  musicDock.classList.add("music-visible");
+  songStart.textContent = "song is playing ♡";
+  songStart.disabled = true;
+});
+
 function celebrate() {
   const layer = document.getElementById("confetti-layer");
   const decorations = ["♡","✿","✦","❀"];
