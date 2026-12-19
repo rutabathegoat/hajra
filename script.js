@@ -24,7 +24,7 @@ document.querySelectorAll(".flower-option").forEach(button => {
 
 function celebrate() {
   const layer = document.getElementById("confetti-layer");
-  const decorations = ["♡","✿","✦","🌷","✨"];
+  const decorations = ["♡","✿","✦","❀"];
   for (let i = 0; i < 42; i++) {
     const piece = document.createElement("span");
     piece.className = "confetti-piece";

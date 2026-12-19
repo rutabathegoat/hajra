@@ -28,9 +28,8 @@
         <h1>Hajra's<br><em>20th birthday</em></h1>
         <div class="hero-art" aria-label="Birthday gift illustration">
           <span class="sparkle s1">✧</span><span class="sparkle s2">✦</span>
-          <div class="big-bow">🎀</div>
-          <div class="gift-box"><span></span></div>
-          <div class="tiny-flower">🌷</div>
+          <div class="gift-box"><span></span><i class="gift-ribbon"></i></div>
+          <span class="hero-petal petal-one"></span><span class="hero-petal petal-two"></span>
         </div>
         <p class="intro-copy">A tiny corner of the internet, made just for you.</p>
         <button class="primary-btn" data-next="gifts">open your surprise <span>♡</span></button>
@@ -43,16 +42,16 @@
         <p class="section-copy">There are a few things waiting for you...</p>
         <div class="gift-grid">
           <button class="gift-choice" data-next="letter">
-            <span class="gift-emoji">💌</span><strong>a little letter</strong><small>something from my heart</small>
+            <span class="gift-illustration letter-icon" aria-hidden="true"><svg viewBox="0 0 64 54"><rect x="7" y="8" width="50" height="38" rx="3"/><path d="M8 12l24 19 24-19"/><path d="M8 44l17-15M56 44L39 29"/><path d="M32 4c-5-7-15 1 0 11C47 5 37-3 32 4z" class="icon-heart"/></svg></span><strong>a little letter</strong><small>something from my heart</small>
           </button>
           <button class="gift-choice" data-next="flowers">
-            <span class="gift-emoji">🌷</span><strong>flowers for you</strong><small>your very own bouquet</small>
+            <span class="gift-illustration flower-icon" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M32 25v32M32 43c-12-13-20-5-8 3M32 49c12-13 20-5 8 3"/><path d="M32 26C19 24 16 11 25 7c4-2 7 2 7 7 0-5 4-9 8-7 9 4 6 17-8 19z"/><path d="M22 56h20"/></svg></span><strong>flowers for you</strong><small>your very own bouquet</small>
           </button>
           <button class="gift-choice" data-next="memories">
-            <span class="gift-emoji">📸</span><strong>our memories</strong><small>little moments, forever</small>
+            <span class="gift-illustration camera-icon" aria-hidden="true"><svg viewBox="0 0 64 54"><path d="M7 15h12l5-7h17l5 7h11a3 3 0 013 3v27a3 3 0 01-3 3H7a3 3 0 01-3-3V18a3 3 0 013-3z"/><circle cx="32" cy="30" r="11"/><circle cx="32" cy="30" r="5"/><path d="M48 22h1"/></svg></span><strong>our memories</strong><small>little moments, forever</small>
           </button>
           <button class="gift-choice" data-next="song">
-            <span class="gift-emoji">🎧</span><strong>a song for you</strong><small>press play, think of us</small>
+            <span class="gift-illustration music-icon" aria-hidden="true"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="24"/><circle cx="32" cy="32" r="15"/><circle cx="32" cy="32" r="4"/><path d="M32 8v20"/></svg></span><strong>a song for you</strong><small>press play, think of us</small>
           </button>
         </div>
         <button class="text-btn" data-next="final">skip to the cake →</button>
@@ -75,11 +74,11 @@
         <p class="eyebrow">picked especially for you</p>
         <h2>A bouquet of <em>tulips</em></h2>
         <p class="section-copy">Because you deserve flowers on your birthday and every ordinary day, too.</p>
-        <div class="bouquet-art" aria-label="Tulip bouquet">🌷🌷🌷<br>🌷💐🌷<br><span>♡</span></div>
+        <div class="bouquet-stage"><span class="bouquet-caption">just because you deserve them</span><img class="bouquet-art" src="images/tulip-bouquet.webp" alt="A hand-tied bouquet of pink, peach and ivory tulips wrapped in blush paper" /></div>
         <div class="flower-picker">
-          <button class="flower-option selected" data-flower="Pink tulips">🌷 pink tulips</button>
-          <button class="flower-option" data-flower="Cream tulips">🤍 cream tulips</button>
-          <button class="flower-option" data-flower="A mixed bouquet">💐 mixed bouquet</button>
+          <button class="flower-option selected" data-flower="Pink tulips"><span class="swatch pink-swatch"></span> pink tulips</button>
+          <button class="flower-option" data-flower="Cream tulips"><span class="swatch cream-swatch"></span> cream tulips</button>
+          <button class="flower-option" data-flower="A mixed bouquet"><span class="swatch mixed-swatch"></span> mixed bouquet</button>
         </div>
         <p class="picked-message" id="flower-message">Your bouquet: pink tulips ♡</p>
         <button class="primary-btn" data-next="gifts">back to surprises</button>
@@ -88,7 +87,7 @@
       <section class="screen" id="memories">
         <p class="eyebrow">little pieces of us</p>
         <h2>Our tiny <em>memory book</em></h2>
-        <p class="section-copy">Replace these spaces with your favourite pictures together.</p>
+        <p class="section-copy">A few little moments I want to keep forever.</p>
         <div class="photo-grid">
           <figure class="photo-card tilt-left"><img src="images/photo1.webp" alt="Rutaba and Hajra together at an event"><figcaption>one of my favourite days</figcaption></figure>
           <figure class="photo-card tilt-right"><img src="images/photo2.webp" alt="A close-up selfie of Rutaba and Hajra"><figcaption>us being us ♡</figcaption></figure>
@@ -115,15 +114,15 @@
         <p class="eyebrow">one last thing...</p>
         <h2>Make a wish, <em>Hajra!</em></h2>
         <div class="cake-scene">
-          <div class="candles"><span>🕯️</span><span>🕯️</span><span>🕯️</span></div>
+          <div class="candles"><span></span><span></span><span></span></div>
           <div class="cake-top"></div><div class="cake-middle"></div><div class="cake-bottom"></div>
           <div class="cake-plate"></div>
-          <div class="cake-flower">🌷</div>
+          <div class="cake-flower" aria-hidden="true"><span></span><span></span><i></i></div>
         </div>
         <h2 class="final-title">Happy 20th Birthday!</h2>
         <p class="final-message">I hope this new chapter brings you all the happiness, love, laughter and beautiful things you deserve. Thank you for being my best friend. I love you endlessly. ♡</p>
         <p class="handwriting final-sign">with all my love, rutaba</p>
-        <button class="primary-btn" id="confetti-btn">celebrate again! ✨</button>
+        <button class="primary-btn" id="confetti-btn">celebrate again! <span class="button-sparkle">✧</span></button>
         <button class="text-btn" data-next="gifts">visit the surprises again</button>
       </section>
 
